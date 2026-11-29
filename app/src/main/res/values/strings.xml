@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">HzPulse</string>
+    <string name="notification_channel_name">Display Monitor Service</string>
+    <string name="notification_channel_description">Keeps your selected display refresh rate and ARR profile active across display state changes.</string>
+    <string name="service_notification_title">HzPulse Display Monitor</string>
+    <string name="service_action_stop">Disable Service</string>
+    <string name="service_action_reapply">Re-apply</string>
+    <string name="nav_control">Control</string>
+    <string name="nav_trends">Trends</string>
+    <string name="nav_settings">Settings</string>
+    <string name="nav_guide">Guide</string>
+    <string name="nav_logs">Health</string>
+    <string name="qs_tile_label">HzPulse Hz</string>
+    <string name="qs_tile_description">Cycle global display refresh rate and VRR profiles directly from Quick Settings.</string>
+    <string name="motion_accessibility_label">HzPulse Cross-App Motion &amp; App Listener</string>
+    <string name="motion_accessibility_description">Optional event-driven listener (zero polling, cannot read screen content) that detects touch, scrolling, and foreground app transitions so Motion Adaptive and Per-App Refresh Rate Rules work across apps.</string>
+</resources>

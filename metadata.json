@@ -1,0 +1,8 @@
+{
+  "name": "Remix HzPulse",
+  "description": "System display refresh rate and Android Adaptive Refresh Rate (ARR) controller with persistent display monitoring, reboot persistence, and crash diagnostics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
