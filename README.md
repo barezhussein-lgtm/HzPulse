@@ -1,23 +1,43 @@
-1. Refresh Rate Control & VRR Engines (Xiaomi)
-Adaptive Modes:
-ARR (Adaptive Refresh Rate): Uses native platform adaptive refresh rate policies when supported by your panel.
-VRR Supported (LTPO / Seamless VRR Tuning): Lets you apply presets (Full Range, Battery Saver, Anti-Flicker), customize minimum/maximum Hz bounds, and toggle Touch Boost and ARR Power-Balanced Downscaling (Android 15+).
-Experimental VRR Slide Engine: Snaps to your chosen top refresh rate on touch or scroll, then glides down step-by-step across your panel's supported refresh ladder to your chosen bottom floor rate when the screen is idle, with adjustable slide speed and idle delay (0.2s–5.0s).
-Motion Adaptive (60 ↔ 90 Hz): Switches between motion ceiling and 60 Hz idle based on interaction.
-Fixed Refresh Locks: One-tap locks for hardware-supported rates (30, 60, 90, 120, 144, and 165 Hz), automatically locking out unsupported tiers and optionally preserving native screen resolution.
-2. Smart Automation & Quick Settings Tile
-Quick Settings Tile: Pin a tile to your notification shade to cycle through your chosen refresh rate profiles from anywhere.
-Policy Rules (with priority & hysteresis):
-Thermal Guard: Automatically lowers refresh rate if battery temperature exceeds a custom threshold (35–50 °C).
-Low Battery Rule: Switches to a power-saving profile below a chosen battery percentage.
-Charging Boost: Switches to a higher profile while plugged in.
-Night Schedule: Automatically lowers refresh rate during configured overnight hours.
-Per-App Profiles & Cross-App Motion: Assign specific refresh targets to individual apps and enable cross-app scroll/touch detection via the optional HzPulse Accessibility service.
-3. Live Telemetry, Hardware Scanning & Trends
-Live Display Hero & Scanner: Displays real-time Hz, active Display.Mode, resolution, system min/peak settings, and scans all hardware-supported discrete and VRR modes (updating on rotation and fold/unfold).
-Power & Hz Trends: Samples live power draw (mW), battery percentage, temperature, and average refresh rate over selectable time windows to compare battery cost across profiles.
-Optional Frame Timing Monitor: Tracks real-time frame times, jank, and dropped frames.
-4. Background Persistence, Setup & Backup
-Background Enforcement: Persistent monitor service (with an optional live Hz number icon in the status bar) that can reapply your profile after screen wake/display changes, Battery Saver toggles, or device reboot.
-Non-Root Setup Guide & Diagnostics: Guided permission checks (WRITE_SETTINGS, notifications, Accessibility), ADB instructions for WRITE_SECURE_SETTINGS, hidden API execution pipeline reports, and exportable/shareable crash and diagnostic logs.
-Appearance & Backup: System, Light, Dark, and pitch-black AMOLED themes, Material You dynamic color (Android 12+), haptic feedback toggle, JSON settings export/import, and adaptive layouts for phones, landscape orientation, foldables, and tablets.
+# HzPulse
+
+**Refresh rate control, smart automation, and live display monitoring for Android**
+
+## 1. Refresh Rate Control & VRR Engines
+
+### Adaptive Modes
+
+- **Adaptive Refresh Rate (ARR)** — Uses Android’s native adaptive refresh rate policies when supported by your display.
+- **Seamless VRR Tuning (LTPO)** — Choose from *Full Range*, *Battery Saver*, and *Anti-Flicker* presets. Set minimum and maximum refresh rates, toggle **Touch Boost**, and enable **ARR Power-Balanced Downscaling** on Android 15+.
+- **Experimental VRR Slide Engine** — Jumps to your chosen maximum refresh rate when you touch or scroll, then steps down through supported rates to your chosen minimum while idle. Adjust the step-down speed and set an idle delay from **0.2 to 5.0 seconds**.
+- **Motion Adaptive (60 ↔ 90 Hz)** — Runs at **90 Hz** during interaction and drops to **60 Hz** when idle.
+
+### Fixed Refresh Rate Locks
+
+Lock your display to **30, 60, 90, 120, 144, or 165 Hz** with one tap. Unsupported rates are automatically disabled. You can also choose to preserve the display’s native resolution.
+
+## 2. Smart Automation & Quick Settings
+
+**Quick Settings Tile** — Cycle through your chosen refresh rate profiles from the notification shade.
+
+| Policy rule | What it does |
+| --- | --- |
+| **Thermal Guard** | Lowers the refresh rate when the battery temperature exceeds a threshold you set between **35 and 50 °C**. |
+| **Low Battery Rule** | Switches to a power-saving profile below your chosen battery percentage. |
+| **Charging Boost** | Switches to a higher refresh rate profile while the device is plugged in. |
+| **Night Schedule** | Lowers the refresh rate during your configured overnight hours. |
+| **Per-App Profiles & Cross-App Motion** | Assigns refresh rate targets to individual apps. The optional **HzPulse Accessibility service** enables touch and scroll detection across apps. |
+
+Policy rules support **priority** to resolve conflicts and **hysteresis** to reduce rapid switching near thresholds.
+
+## 3. Live Telemetry, Hardware Scanning & Trends
+
+- **Live Display & Hardware Scanner** — Shows real-time refresh rate, the active `Display.Mode`, resolution, and the system’s minimum and peak refresh rate settings. Scans hardware-supported fixed and variable refresh rate modes and updates on rotation, fold, or unfold.
+- **Power & Refresh Rate Trends** — Samples live power draw in **mW**, battery percentage, battery temperature, and average refresh rate. Choose a time window to compare battery use across profiles.
+- **Optional Frame Timing Monitor** — Tracks frame times, jank, and dropped frames in real time.
+
+## 4. Background Persistence, Setup & Backup
+
+- **Background Enforcement** — A persistent monitor can reapply your profile after screen wake, display changes, Battery Saver toggles, or a reboot. An optional status bar icon shows the current refresh rate.
+- **Non-Root Setup & Diagnostics** — Guided checks cover `WRITE_SETTINGS`, notifications, and Accessibility. Includes ADB instructions for granting `WRITE_SECURE_SETTINGS`, reports on hidden API execution, and exportable crash and diagnostic logs.
+- **Appearance & Haptics** — Choose **System**, **Light**, **Dark**, or **AMOLED Black**. Enable Material You dynamic color on **Android 12+** and toggle haptic feedback.
+- **Settings Backup & Adaptive Layouts** — Export and import settings as **JSON**. The interface adapts to phones, tablets, foldables, and landscape orientation.
