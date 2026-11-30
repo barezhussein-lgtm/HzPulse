@@ -1,3 +1,4 @@
+<img width="1220" height="6697" alt="Screenshot_2026_12_01_01_13_08_214_com_aistudio_hzpulse_k9v2mx_arhuta" src="https://github.com/user-attachments/assets/a7d60eda-38a6-449e-8c8f-ecd4015f51b8" />
 # HzPulse
 
 **Refresh rate control, smart automation, and live display monitoring for Android (Tested on Xiaomi)**
