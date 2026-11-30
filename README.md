@@ -1,6 +1,6 @@
 # HzPulse
 
-**Refresh rate control, smart automation, and live display monitoring for Android**
+**Refresh rate control, smart automation, and live display monitoring for Android (Tested on Xiaomi)**
 
 ## 1. Refresh Rate Control & VRR Engines
 
@@ -41,3 +41,4 @@ Policy rules support **priority** to resolve conflicts and **hysteresis** to red
 - **Non-Root Setup & Diagnostics** — Guided checks cover `WRITE_SETTINGS`, notifications, and Accessibility. Includes ADB instructions for granting `WRITE_SECURE_SETTINGS`, reports on hidden API execution, and exportable crash and diagnostic logs.
 - **Appearance & Haptics** — Choose **System**, **Light**, **Dark**, or **AMOLED Black**. Enable Material You dynamic color on **Android 12+** and toggle haptic feedback.
 - **Settings Backup & Adaptive Layouts** — Export and import settings as **JSON**. The interface adapts to phones, tablets, foldables, and landscape orientation.
+Download Link https://drive.google.com/file/d/11aj1W-0UYs2PxhmUy8kW6Fy_gDrX4Fou/view?usp=sharing
